@@ -1,0 +1,5 @@
+# Vertices are intercepts[i] * e_i in the affine lattice in Z^12.
+intercepts = [90, 6, 9, 15, 4389, 21, 33, 57, 15249, 39, 51, 69]
+
+# Optional candidate in 2P, in the same coordinate order.
+hole = [1, 1, 2, 4, 1, 1, 10, 18, 1, 12, 5, 18]
